@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reda | Online Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="container nav-content">
+
+  <div class="logo">Anas <span>Store</span> <img src="img/icon.png" alt=""></div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search products..." id="search-input">
+    <button id="search-btn">🔍</button>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#electronics">Electronics</a>
+  </nav>
+
+  <div class="cart-icon" id="cart-btn">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+</div>
+
+  
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Break Disc deals on this</h1>
+        <p>Up To 70% Off on top products</p>
+        <button class="btn-primary">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="slider">
+        <div class="container">
+
+
+            <!-- Swiper -->
+            <div class="slide-swp mySwiper">
+
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="#"><img src="img/banner_home1.png" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#"><img src="img/banner_home2.png" alt=""></a>
+                    </div>
+
+                    
+                </div>
+                <div class="swiper-pagination"></div>
+
+              </div>
+
+        </div>
+    </div>
+
+    <div class="banners_4">
+        <div class="container">
+
+
+            <div class="box">
+                <a href="#" class="link_btn"></a>
+
+                <img src="img/banner3_1.png" alt="">
+                <div class="text">
+                    <h5>Break Disc</h5>
+                    <h5>deals on this</h5>
+
+                    <div class="sale">
+                        <p>Up <br> To</p>
+                        <span>70%</span>
+                    </div>
+
+                    <h6>Shop Now</h6>
+
+                </div>
+            </div>
+
+
+            
+            <div class="box">
+                <a href="#" class="link_btn"></a>
+
+                <img src="img/banner3_2.png" alt="">
+                <div class="text">
+                    <h5>Break Disc</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br> To</p>
+                        <span>70%</span>
+                    </div>
+
+                    <h6>Shop Now</h6>
+
+                </div>
+            </div>
+
+
+            
+            <div class="box">
+                <a href="#" class="link_btn"></a>
+
+                <img src="img/banner3_3.png" alt="">
+                <div class="text">
+                    <h5>Break Disc</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br> To</p>
+                        <span>70%</span>
+                    </div>
+
+                    <h6>Shop Now</h6>
+
+                </div>
+            </div>
+
+
+            
+            <div class="box">
+                <a href="#" class="link_btn"></a>
+
+                <img src="img/banner3_4.png" alt="">
+                <div class="text">
+                    <h5>Break Disc</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br> To</p>
+                        <span>70%</span>
+    
+                    </div>
+                    <h6>Shop Now</h6>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+  <!-- Products -->
+  <main class="container main-layout">
+    <section class="products-section" id="products">
+      <h2>Hot Deals</h2>
+      <div id="categories-container"></div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="close-cart">✕</button>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          Total: $<span id="cart-total">0</span>
+        </div>
+        <button class="btn-primary" id="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-top">
+
+    <div class="footer-col">
+      <h3 class="footer-logo">Anas <span> Online Shop </span></h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi, vero?</p>
+
+      <ul class="footer-contact">
+        <li><a href="#">📞 01000000000</a></li>
+        <li><a href="#">📘 Facebook</a></li>
+        <li><a href="#">📸 Instagram</a></li>
+        <li><a href="#">📧 info@reda-store.com</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Find It Fast</h4>
+      <ul>
+        <li><a href="#">Laptops & Computers</a></li>
+        <li><a href="#">Smart Phones & Tablets</a></li>
+        <li><a href="#">TV & Audio</a></li>
+        <li><a href="#">Appliances</a></li>
+        <li><a href="#">Jewelry & Watches</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Your Account</a></li>
+        <li><a href="#">Returns & Exchanges</a></li>
+        <li><a href="#">Shipping & Delivery</a></li>
+        <li><a href="#">Estimated Delivery Time</a></li>
+        <li><a href="#">Purchase History</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Service Us</h4>
+      <ul>
+        <li><a href="#">Support Center</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Reda Store. All Rights Reserved.</p>
+
+    <div class="payment-icons">
+      <img src="img/payment_method.png" alt="MasterCard">
+    </div>
+  </div>
+</footer>
+  
+
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="swiper.js"></script>
+</body> 
+</html>
